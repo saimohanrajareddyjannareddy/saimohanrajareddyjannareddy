@@ -1,0 +1,4 @@
+Asset | Source | Link | Licence
+kloofendal_48d_partly_cloudy_puresky (hdri, 4k) | Poly Haven | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky | CC0 1.0
+asphalt_track (asphalt, 2k) | Poly Haven | https://polyhaven.com/a/asphalt_track | CC0 1.0
+All buildings, vehicles, trees, people, signals and street furniture | modelled for this project by the scripts in scripts/ | - | own work
